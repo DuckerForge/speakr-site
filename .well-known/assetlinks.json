@@ -1,0 +1,15 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls",
+      "delegate_permission/common.get_login_creds"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.speakr.app",
+      "sha256_cert_fingerprints": [
+        "F9:11:9F:D9:E4:DD:88:F6:3B:0A:3D:0A:73:BB:70:68:87:BC:A4:98:11:EB:57:80:10:A3:44:45:D6:61:8E:41"
+      ]
+    }
+  }
+]
